@@ -1,9 +1,6 @@
 # Day 1 — Absolute Basics for AI/ML (NumPy, Pandas, Matplotlib)
 
-Hi! Follow these steps exactly. Copy–paste the commands as shown.
-
 ---
-
 ## 0) Check that Python is installed
 Open a terminal (Command Prompt/PowerShell on Windows; Terminal on Mac/Linux) and run:
 
@@ -132,19 +129,7 @@ students_marks.png
 ```
 in the project folder.
 
-> If the window doesn't appear on your system, no problem: just open the saved image file.
 
----
-
-## 9) Common issues & fixes
-- **`pip: command not found`** → Use `python -m pip install ...` (or `python3 -m pip ...` on Mac/Linux).
-- **Virtual environment won't activate on Windows PowerShell** → Use CMD: `.venv\Scripts\activate.bat`
-- **`ModuleNotFoundError`** → Make sure the venv is active and `pip install -r requirements.txt` ran successfully.
-
----
-
-## 10) You're done with Day 1!
-You now know:
 - How to set up a clean Python environment
 - NumPy array operations
 - Pandas for reading CSVs and basic analysis
